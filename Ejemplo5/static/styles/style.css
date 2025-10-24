@@ -27,3 +27,16 @@ button:hover {
     color: darkblue;
     text-decoration: underline;
 }
+
+.button_form {
+    color: green;
+    background: burlywood;
+    padding: 3px;
+    border: 1px solid darkgreen;   
+    cursor: pointer;
+    text-decoration: none;
+}
+.button_form:hover {
+    color: darkgreen;
+    text-decoration: underline;
+}
