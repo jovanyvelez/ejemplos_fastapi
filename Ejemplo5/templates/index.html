@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/styles/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Vamos a enviar un id entero</h1>
+    <ul>
+        <li>
+            <form action="/items" method="get">
+                <input type="hidden" name="item_id" value="3">
+                <button type="submit">Enviar "3"</button>
+            </form>
+        </li>
+        <li>
+            <form action="/items" method="get">
+                <input type="hidden" name="item_id" value="7">
+                <button type="submit">Enviar "7"</button>
+            </form>
+        </li>
+    </ul>
+    <h2>Enviar información del usuario</h2>
+    <form action="/user" method="get">
+        <input type="text" name="nombre" placeholder="Nombre">
+        <input type="hidden" name="user_id" value="123">
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
